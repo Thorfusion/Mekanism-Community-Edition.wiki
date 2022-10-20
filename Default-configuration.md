@@ -1,3 +1,4 @@
+```
 # Configuration file
 
 client {
@@ -600,3 +601,4 @@ usage {
     D:RotaryCondensentratorUsage=50.0
     D:SeismicVibratorUsage=50.0
 }
+```
