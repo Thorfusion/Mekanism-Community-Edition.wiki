@@ -1,4 +1,4 @@
-```
+```cfg
 # Configuration file
 
 client {
