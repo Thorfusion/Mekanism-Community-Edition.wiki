@@ -2,7 +2,7 @@
 
 ## General
 
-### I:DigitalMinerMaxRadius=64
+### DigitalMinerMaxRadius
 
 This allows to change the maxium range for the digital miner
 ```cfg
@@ -14,13 +14,13 @@ I:DigitalMinerMaxRadius=32
 
 ## generation
 
-### B:EnableWindmillWhitelist=true
+### EnableWindmillWhitelist
 This enables or disables the dimension whitelist for windmills
 ```cfg
 B:EnableWindmillWhitelist=true
 ```
 
-### S:winddimensionids
+### winddimensionids
 If you want to whitelist the dimension 0, -14, -20 and 34 you can do
 
 ```cfg
