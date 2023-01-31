@@ -1,4 +1,17 @@
+This list only shows the configuration added in the community edition, and this is an incomplete list.
+
 # Mekanism
+
+## client
+
+### DoMultiblockSparkle
+```cfg
+B:DoMultiblockSparkle=true
+```
+### MultiblockSparkleIntesity
+```cfg
+I:MultiblockSparkleIntesity=6
+```
 
 ## General
 
@@ -8,6 +21,31 @@ This allows to change the maxium range for the digital miner
 ```cfg
 # Select range from 1 to 64, we do not recommend going over 32
 I:DigitalMinerMaxRadius=32
+```
+
+### EnableDiamondCompat
+```cfg
+B:EnableDiamondCompat=true
+```
+
+### EnablePoorOresCompat
+```cfg
+B:EnablePoorOresCompat=true
+```
+
+### EnableQuartzCompat
+```cfg
+B:EnableQuartzCompat=true
+```
+
+### EnableSiliconCompat
+```cfg
+B:EnableSiliconCompat=true
+```
+
+### enableBoPProgression
+```cfg
+B:enableBoPProgression=true
 ```
 
 ### EnableSingleUseCardboxes
@@ -30,9 +68,44 @@ Sets the tier for mekanism generators to use when using industrialcraft energy
 I:IC2SourceTier=4
 ```
 
+### OreDictOsmium
+```cfg
+B:OreDictOsmium=true
+```
+
+### OreDictPlatinum
+```cfg
+B:OreDictPlatinum=false
+```
+
+### UpdateNotificationsv2
+```cfg
+B:UpdateNotificationsv2=false
+```
+
+### MethaneBurnTime
+```cfg
+I:MethaneBurnTime=
+```
+
 # MekanismGenerators
 
 ## generation
+
+### BiogasDuration
+```cfg
+D:BioGeneration=
+```
+
+### EthanolDuration
+```cfg
+I:EthanolDuration=
+```
+
+### EthanolMultiplier
+```cfg
+D:EthanolMultiplier=
+```
 
 ### EnableWindmillWhitelist
 This enables or disables the dimension whitelist for windmills
