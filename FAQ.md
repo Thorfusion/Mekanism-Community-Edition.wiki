@@ -1,5 +1,5 @@
 <details>
-<summary>Crashes on load?</summary>
+<summary><h2>Crashes on load?</h2></summary>
 
 Forge for 1.7.10 is so old that the links it tries to get dependencies do nolonger work, aswell with encrypted traffic.
 The mod's dependencies are Codechickenlib and Forge Multipart, the latest release should have fixed this.
