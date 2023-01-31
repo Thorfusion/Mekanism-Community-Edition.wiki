@@ -13,11 +13,11 @@ Thorfusion has its own maven at ```https://maven.thorfusion.com```, feel free to
 dependencies {
     //This will uses the latest version of MEK:CE 1.7.10 builds
     compile(group: 'mekanism', name: 'Mekanism-Community-Edition', version: '1.7.10-9.10.+', classifier: 'API')
-    //This will an selected version of MEK:CE 1.7.10 builds which in case is 24
+    //This will use an selected version of MEK:CE 1.7.10 builds which in case is 24
     compile(group: 'mekanism', name: 'Mekanism-Community-Edition', version: '1.7.10-9.10.24', classifier: 'API')
     //This will use the latest version of MEK:CE 1.12.2 builds
     compile(group: 'mekanism', name: 'Mekanism-Community-Edition', version: '1.12.2-9.12.+', classifier: 'API')
-    //This will an selected version of MEK:CE 1.12.2 builds which in case is 2
+    //This will use an selected version of MEK:CE 1.12.2 builds which in case is 2
     compile(group: 'mekanism', name: 'Mekanism-Community-Edition', version: '1.12.2-9.12.2', classifier: 'API')
 }
 ```
