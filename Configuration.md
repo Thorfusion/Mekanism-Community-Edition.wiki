@@ -24,26 +24,32 @@ I:DigitalMinerMaxRadius=32
 ```
 
 ### EnableDiamondCompat
+Allows oredict'ed diamonds to be used in the enrichment chamber, like synthetic diamonds.
 ```cfg
 B:EnableDiamondCompat=true
 ```
 
 ### EnablePoorOresCompat
+Allows poor ores from railcraft to be used in the purification chamber and gives one clump ie one ingot.
 ```cfg
 B:EnablePoorOresCompat=true
 ```
 
 ### EnableQuartzCompat
+Allows quartz dust to be enriched into quartz
+Also allows quartz ore to be enriched into quartz dust
 ```cfg
 B:EnableQuartzCompat=true
 ```
 
 ### EnableSiliconCompat
+When a mod that adds silicon (galacticraft, enderio and projectred) is detected, recipe for control circuit is changed from using iron to silicon in the metalurgic infuser
 ```cfg
 B:EnableSiliconCompat=true
 ```
 
 ### enableBoPProgression
+when true and biome's o plenty is installed atomic alloy is made by using ender instead of obsidian
 ```cfg
 B:enableBoPProgression=true
 ```
@@ -69,16 +75,19 @@ I:IC2SourceTier=4
 ```
 
 ### OreDictOsmium
+Adds the oredict (osmium) to osmium
 ```cfg
 B:OreDictOsmium=true
 ```
 
 ### OreDictPlatinum
+Adds the oredict (platinum) to osmium
 ```cfg
 B:OreDictPlatinum=false
 ```
 
 ### UpdateNotificationsv2
+Thorfusion update notification server
 ```cfg
 B:UpdateNotificationsv2=false
 ```
