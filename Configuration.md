@@ -142,7 +142,7 @@ This allows the option to disable certain recipes in mekanism
 In MEK:CE 9.10.18, the config file system was changed, see below where configs moved.
 + config/mekanism/BoxBlacklist.txt has been renamed into config/mekanism/MekanismCardboardBoxBlacklist.txt
 + config/Mekanism.cfg has been split up into four config files that will now be under the mekanism folder
- + Catogory recipes and generationrecipes has been moved to config/mekanism/MekanismRecipes.cfg
- + Catogory generation has been moved to config/mekanism/MekanismGenerators.cfg
- + Catogory tools has been moved to config/mekanism/MekanismTools.cfg
- + The remaning catogories has been moved to config/mekanism/Mekanism.cfg
+   + Catogory recipes and generationrecipes has been moved to config/mekanism/MekanismRecipes.cfg
+   + Catogory generation has been moved to config/mekanism/MekanismGenerators.cfg
+   + Catogory tools has been moved to config/mekanism/MekanismTools.cfg
+   + The remaning catogories has been moved to config/mekanism/Mekanism.cfg
