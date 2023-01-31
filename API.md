@@ -3,7 +3,7 @@ Mekanism 1.7.10 Community Edition has depricated the mdk and now uses an api, ju
 Thorfusion has its own maven at [https://maven.thorfusion.com], feel free to explore.
 
 The current structure of the maven repo's that you need to know
-+ The central maven [https://maven.thorfusion.com/artifactory/central/] is a virtual repo that combines several repos together and making one central one. the central maven also contains the thorfusion repo.
++ The central maven ```https://maven.thorfusion.com/artifactory/central/``` is a virtual repo that combines several repos together and making one central one. the central maven also contains the thorfusion repo.
 + The thorfusion maven [https://maven.thorfusion.com/artifactory/thorfusion/] is the repo that releases get pushed to, if its forks or original mods in the thorfusion organisation on github
 + The dev maven [https://maven.thorfusion.com/artifactory/dev/] is our dev repo, where dev builds get pushed to, central does not contain this repo.
 
