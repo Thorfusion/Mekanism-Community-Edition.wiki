@@ -23,3 +23,7 @@ dependencies {
 ```
 
 Remember that when using the latest dependency like '1.7.10-9.10.+' will also work on our dev repo. so if you add the dev repo to repositories in your buildscript, it will always get the latest dev build.
+
+## Mod examples on how to use the new api for MEK:CE
++ [Thorfusion/TerralizationCompat](https://github.com/Thorfusion/TerralizationCompat)
++ [Thorfusion/Titanpower](https://github.com/Thorfusion/Titanpower)
