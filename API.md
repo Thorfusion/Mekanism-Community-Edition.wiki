@@ -11,7 +11,7 @@ Thorfusion has its own maven at ```https://maven.thorfusion.com```, feel free to
 
 ```gradle
 dependencies {
-    //This will uses the latest version of MEK:CE 1.7.10 builds
+    //This will use the latest version of MEK:CE 1.7.10 builds
     compile(group: 'mekanism', name: 'Mekanism-Community-Edition', version: '1.7.10-9.10.+', classifier: 'API')
     //This will use an selected version of MEK:CE 1.7.10 builds which in case is 24
     compile(group: 'mekanism', name: 'Mekanism-Community-Edition', version: '1.7.10-9.10.24', classifier: 'API')
