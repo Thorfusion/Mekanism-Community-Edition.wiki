@@ -10,6 +10,26 @@ This allows to change the maxium range for the digital miner
 I:DigitalMinerMaxRadius=32
 ```
 
+### EnableSingleUseCardboxes
+This allows to force single use on cardboxes or not
+```cfg
+B:EnableSingleUseCardboxes=true
+```
+
+### IC2SinkTier
+Sets the tier for mekanism machines to use when using industrialcraft energy
+```cfg
+# Tier level for machines, we recommend setting it to tier 2 for ic2 classic
+I:IC2SinkTier=4
+```
+
+### IC2SourceTier
+Sets the tier for mekanism generators to use when using industrialcraft energy
+```cfg
+# Tier level for generators, we recommend setting it to tier 2 for ic2 classic
+I:IC2SourceTier=4
+```
+
 # MekanismGenerators
 
 ## generation
