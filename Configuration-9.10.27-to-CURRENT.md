@@ -147,8 +147,8 @@ This allows the option to disable certain recipes in mekanism
 In MEK:CE 9.10.27, the config file system was changed again, see below where configs moved.
 + configs added by MEK:CE was moved to its own config file to make new user experience easier.
    + MEK:CE configuration in catogory client in Mekanism.cfg went to mekce_client in MekanismCE.cfg
-   + MEK:CE configuration in catogory client general in Mekanism.cfg went to mekce in MekanismCE.cfg
-   + MEK:CE configuration in catogory client generators in MekanismGenerators.cfg went to mekce_generators in MekanismCE.cfg
+   + MEK:CE configuration in catogory general in Mekanism.cfg went to mekce in MekanismCE.cfg
+   + MEK:CE configuration in catogory generators in MekanismGenerators.cfg went to mekce_generators in MekanismCE.cfg
 + There was also a namechange for catogry Recipes in MekanismRecipes to recipes.
 + There was also a namechange for winddimensionids to Winddimensionids
 + There was also a namechange for enableBoPProgression to EnableBoPProgression
