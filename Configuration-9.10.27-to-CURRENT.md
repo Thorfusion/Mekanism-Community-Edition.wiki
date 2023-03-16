@@ -104,6 +104,16 @@ Adds the oredict (platinum) to osmium
 B:OreDictPlatinum=false
 ```
 
+### accurateHeavyWaterCapture
+```cfg
+B:accurateHeavyWaterCapture=true
+```
+
+### heavyWaterChance
+```cfg
+I:heavyWaterChance=4
+```
+
 ## mekce_generation
 
 ### BiogasDuration
