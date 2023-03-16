@@ -11,6 +11,7 @@ B:UpdateNotificationsv2=false
 ```
 
 ### MethaneBurnTime
+Multiplier applied to Methane Gas duration in a Bio-Generator.
 ```cfg
 I:MethaneBurnTime=
 ```
@@ -20,10 +21,12 @@ I:MethaneBurnTime=
 ## mekce_client
 
 ### DoMultiblockSparkle
+Multiblock Structures emit particles on completion.
 ```cfg
 B:DoMultiblockSparkle=true
 ```
 ### MultiblockSparkleIntesity
+Regulates the number of particles spawned when a multiblock structure is valid. 
 ```cfg
 I:MultiblockSparkleIntesity=6
 ```
@@ -31,7 +34,6 @@ I:MultiblockSparkleIntesity=6
 ## mekce
 
 ### DigitalMinerMaxRadius
-
 This allows to change the maxium range for the digital miner
 ```cfg
 # Select range from 1 to 64, we do not recommend going over 32
@@ -105,16 +107,19 @@ B:OreDictPlatinum=false
 ## mekce_generation
 
 ### BiogasDuration
+Multiplier applied to the duration of Biomass in the Bio-Generator
 ```cfg
 D:BioGeneration=
 ```
 
 ### EthanolDuration
+Multiplier applied to the duration of Ethanol in the Bio-Generator
 ```cfg
 I:EthanolDuration=
 ```
 
 ### EthanolMultiplier
+Multiplier applied to the energy output of Ethanol in the Bio-Generator
 ```cfg
 D:EthanolMultiplier=
 ```
