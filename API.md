@@ -1,29 +1,28 @@
-Mekanism 1.7.10 Community Edition has depricated the mdk and now uses an api, just like what newer mek uses. this guide also works on the 1.12.2 community edition aswell.
+The Mekanism CE `API` classifier supplies the compile-time API for Forge add-ons on Minecraft 1.7.10 and 1.12.2. For a playable pack, install the matching Core and module jars or the combined `ALL` jar. [[Modpack guide|Modpack-guide]]
 
-Thorfusion has its own maven at ```https://maven.thorfusion.com```, feel free to explore.
+## Maven repositories
 
-## Thorfusion maven repo's
-+ The central maven ```https://maven.thorfusion.com/artifactory/central/``` is a virtual repo that combines several repos together and making one central one. the central maven also contains the thorfusion repo.
-+ The thorfusion maven ```https://maven.thorfusion.com/artifactory/thorfusion/``` is the repo that releases get pushed to, if its forks or original mods in the thorfusion organisation on github
-+ The dev maven ```https://maven.thorfusion.com/artifactory/dev/``` is our dev repo, where dev builds get pushed to, central does not contain this repo.
+| Build | Download repository | Available versions |
+| --- | --- | --- |
+| Releases | `https://mavenfiles.thorfusion.com/thorfusion/` | [Release metadata](https://mavenfiles.thorfusion.com/thorfusion/mekanism/Mekanism-Community-Edition/maven-metadata.xml) |
+| Development builds | `https://mavenfiles.thorfusion.com/dev/` | [Development metadata](https://mavenfiles.thorfusion.com/dev/mekanism/Mekanism-Community-Edition/maven-metadata.xml) |
 
-## Declaring dependencies
+The coordinates are `mekanism:Mekanism-Community-Edition:<minecraft-version>-<ce-version>:<classifier>`. A development build includes its build suffix in the version. Pin the full version when distributing a pack so that everyone downloads the same files.
 
-```gradle
+## Gradle example
+
+This example targets the published 1.12.2 release.
+
+```groovy
+repositories {
+    maven { url = uri('https://mavenfiles.thorfusion.com/thorfusion/') }
+}
+
 dependencies {
-    //This will use the latest version of MEK:CE 1.7.10 builds
-    compile(group: 'mekanism', name: 'Mekanism-Community-Edition', version: '1.7.10-9.10.+', classifier: 'API')
-    //This will use an selected version of MEK:CE 1.7.10 builds which in case is 24
-    compile(group: 'mekanism', name: 'Mekanism-Community-Edition', version: '1.7.10-9.10.24', classifier: 'API')
-    //This will use the latest version of MEK:CE 1.12.2 builds
-    compile(group: 'mekanism', name: 'Mekanism-Community-Edition', version: '1.12.2-9.12.+', classifier: 'API')
-    //This will use an selected version of MEK:CE 1.12.2 builds which in case is 2
-    compile(group: 'mekanism', name: 'Mekanism-Community-Edition', version: '1.12.2-9.12.2', classifier: 'API')
+    compileOnly 'mekanism:Mekanism-Community-Edition:1.12.2-9.12.17:API'
 }
 ```
 
-Remember that when using the latest dependency like '1.7.10-9.10.+' will also work on our dev repo. so if you add the dev repo to repositories in your buildscript, it will always get the latest dev build.
+For the published 1.7.10 release, use `mekanism:Mekanism-Community-Edition:1.7.10-9.10.52:API`. Older ForgeGradle projects that declare dependencies with `compile` can use the same coordinate. To test a specific development build, use the development repository above and the full version from its metadata.
 
-## Mod examples on how to use the new api for MEK:CE
-+ [Thorfusion/TerralizationCompat](https://github.com/Thorfusion/TerralizationCompat)
-+ [Thorfusion/Titanpower](https://github.com/Thorfusion/Titanpower)
+Examples of add-ons using the CE API include [TerralizationCompat](https://github.com/Thorfusion/TerralizationCompat) and [Titanpower](https://github.com/Thorfusion/Titanpower).

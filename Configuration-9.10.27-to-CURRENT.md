@@ -1,3 +1,5 @@
+**For recent packs, see the [[modpack guide|Modpack-guide]], [[energy and resource settings|Energy-and-resource-configuration]], and [[module configuration|Module-configuration]].** This page records the historical 1.7.10 configuration layout introduced in 9.10.27. Check the version-specific guides for current and upcoming key names and defaults.
+
 This list only shows the configuration added in the community edition, and this is an incomplete list.
 
 # MEK:CE config file system change
