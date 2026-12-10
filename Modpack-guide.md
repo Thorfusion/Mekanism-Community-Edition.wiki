@@ -33,9 +33,13 @@ A pack can load MekaSuit and still lack ingredients for particular upgrades. Che
 | Elytra | Both pellet types. On 1.7.10 it also needs Et Futurum Requiem with Elytra support enabled. |
 | Dosimeter and Geiger | Nuclear supplies the radiation system and enables the recipes. |
 | Solar Recharging and Geothermal Generator | Generators supplies these upgrades for the helmet and leggings. |
-| Frost Walker | Available on 1.12.2. The 1.7.10 item has no survival recipe or ice-forming effect. |
+| Frost Walker | Uses vanilla Frost Walker on 1.12.2. Upcoming 1.7.10 builds enable the same recipe when Et Futurum Requiem has `B:frostWalker=true` in `config/etfuturum/enchantspotions.cfg`. Install one or two units in MekaSuit Boots for Frost Walker I or II. CE uses the enchantment ID chosen in that file. |
 
-Nuclear supplies lead and the two pellet types. Other mods or pack scripts can supply the matching ore-dictionary ingredients. With just Core, Ultimate, and MekaSuit in the upcoming builds, **23 of 31** registered upgrades were craftable on 1.7.10 and **24 of 31** on 1.12.2. With Generators and Nuclear added, the counts rose to **31 of 33** and **33 of 33**. Enabling Et Futurum Elytra support on 1.7.10 brought that version to **32 of 33**.
+Packs installing Et Futurum Requiem 2.6.2 also need UniMixins with its GTNH Mixins module enabled. [Et Futurum Requiem dependency notes](https://github.com/Roadhog360/Et-Futurum-Requiem/releases/tag/2.6.1)
+
+Et Futurum Requiem 2.6.2 checks for movement on both the X and Z axes before forming another patch of ice. Walking exactly north, south, east, or west can leave a gap with either MekaSuit Boots or ordinary enchanted boots. [Et Futurum Requiem 2.6.2 implementation](https://github.com/Roadhog360/Et-Futurum-Requiem/blob/2.6.2/src/main/java/ganymedes01/etfuturum/ModEnchantments.java#L35-L65)
+
+Nuclear supplies lead and the two pellet types. Other mods or pack scripts can supply the matching ore-dictionary ingredients. With just Core, Ultimate, and MekaSuit in the upcoming builds, **23 of 31** registered upgrades were craftable on 1.7.10 and **24 of 31** on 1.12.2. With Generators and Nuclear added, the counts rose to **31 of 33** and **33 of 33**. With Generators and Nuclear on upcoming 1.7.10 builds, enabling either Elytra or Frost Walker in Et Futurum brings the count to **32 of 33**. Enabling both makes all **33 of 33** upgrades craftable.
 
 ## Upgrading an existing pack
 
