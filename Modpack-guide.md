@@ -1,6 +1,6 @@
 Mekanism Community Edition supports Forge packs on **Minecraft 1.7.10** and **1.12.2**. Core provides processing, factories, storage, and transport. CE also backports machines and equipment, expands ore-dictionary support, and fixes server performance problems and item duplication bugs.
 
-**Version scope.** The published `9.10.52` (1.7.10) and `9.12.17` (1.12.2) tags predate the upcoming parity changes. The development builds can report those same CE version numbers. Check the source or changelog of the jar you distribute before relying on an upcoming setting. [1.7.10 tagged source](https://github.com/Thorfusion/Mekanism-Community-Edition/tree/9.10.52) · [1.12.2 tagged source](https://github.com/Thorfusion/Mekanism-Community-Edition/tree/9.12.17)
+**Version scope.** The published baselines are `9.10.52` on 1.7.10 and `9.12.17` on 1.12.2. The upcoming builds are `9.10.53` and `9.12.18`. [[Changelog and tested upgrade behavior|Changelog-9.10.53-and-9.12.18]] · [[What CE adds to original Mekanism|What-Mekanism-Community-Edition-adds]]
 
 ## What CE changes for a pack
 

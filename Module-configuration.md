@@ -14,7 +14,7 @@ Run the pack once with the intended modules installed to generate its Forge conf
 | `config/mekanism/MekanismUltimate.cfg` | Ultimate Factories, the Dimensional Stabilizer, and nutritional paste. |
 | `config/mekanism/MekanismNuclear.cfg` | Nuclear ore generation, fission, radiation, and SPS processing. |
 | `config/mekanism/MekanismMekaSuit.cfg` | Tool and armor balance, upgrade behavior, and the Modification Station. |
-| `config/DefenseTech.cfg` | **1.7.10 only.** DefenseTech has its own top-level file. |
+| `config/DefenseTech.cfg` on 9.10.52, `config/mekanism/DefenseTech.cfg` in upcoming 9.10.53 | **1.7.10 only.** DefenseTech ore generation, chunk loading, effects and client rendering. |
 
 On **1.12.2**, Nuclear and MekaSuit keep using an existing legacy top-level module config if the corresponding file under `config/mekanism/` is absent. Check which file the pack already uses before generating or distributing a second copy.
 
@@ -82,4 +82,6 @@ The optional Generators upgrades use the same defaults under different names.
 
 ## DefenseTech on 1.7.10
 
-In `config/DefenseTech.cfg`, `general` → `Allow Chunk Loading` defaults to `true` and is independent of the Ultimate Dimensional Stabilizer setting. `Generate Sulfur Ore` also defaults to `true`. Packs supplying their own sulfur can disable it here. The `explosives` category contains the individual content toggles.
+Upcoming 9.10.53 moves an existing top-level `DefenseTech.cfg` into `config/mekanism/` on upgrade. In the dedicated-server rehearsal, all 49 old settings were preserved, including disabled sulfur generation.
+
+Under `general`, `Allow Chunk Loading` defaults to `true` and is independent of the Ultimate Dimensional Stabilizer. `Generate Sulfur Ore` also defaults to `true`. Set it to `false` when another mod supplies sulfur. `Pollutive Nuclear` controls contamination effects, including fallout when Nuclear is installed. The `explosives` category contains the individual content toggles. In 9.10.53, resource packs for the original models can enable the client setting `Use Legacy Models` and restart the client. [[DefenseTech release changes|Changelog-9.10.53-and-9.12.18]]
